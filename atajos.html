@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atajos y Flujo GitHub — Git Cheat Sheet</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div>
+        <span class="badge">DAW · Buenas Prácticas</span>
+        <h1>Atajos y Flujo PR</h1>
+        <p class="subtitle">Convenciones de commits, limpieza de historial y ciclo de Pull Request.</p>
+      </div>
+      <nav aria-label="Navegación principal" class="main-nav">
+        <a href="index.html">Comandos por Fases</a>
+        <a href="atajos.html" class="active" aria-current="page">Atajos y Flujo PR</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="grid-fases">
+      <article class="card">
+        <div class="card-header">
+          <span class="phase-number">CC</span>
+          <h2>Conventional Commits</h2>
+        </div>
+        <ul class="command-list">
+          <li>
+            <div class="cmd-row">
+              <code>feat: añadir sección de atajos</code>
+              <button type="button" class="copy-btn" data-cmd="feat: ">Copiar</button>
+            </div>
+            <p>Incorpora una nueva funcionalidad visible para el usuario.</p>
+          </li>
+          <li>
+            <div class="cmd-row">
+              <code>fix: cerrar etiqueta en plantilla</code>
+              <button type="button" class="copy-btn" data-cmd="fix: ">Copiar</button>
+            </div>
+            <p>Corrige un error o fallo detectado en el código.</p>
+          </li>
+          <li>
+            <div class="cmd-row">
+              <code>docs: actualizar guía de arranque</code>
+              <button type="button" class="copy-btn" data-cmd="docs: ">Copiar</button>
+            </div>
+            <p>Modifica únicamente documentación como el archivo README.</p>
+          </li>
+          <li>
+            <div class="cmd-row">
+              <code>style: mejorar contraste en tarjetas</code>
+              <button type="button" class="copy-btn" data-cmd="style: ">Copiar</button>
+            </div>
+            <p>Ajusta estilos visuales o formato sin alterar la lógica.</p>
+          </li>
+          <li>
+            <div class="cmd-row">
+              <code>chore: configurar flujo de CI</code>
+              <button type="button" class="copy-btn" data-cmd="chore: ">Copiar</button>
+            </div>
+            <p>Tareas de mantenimiento, configuración o herramientas internas.</p>
+          </li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <span class="phase-number">PR</span>
+          <h2>Ciclo GitHub Flow</h2>
+        </div>
+        <ol class="step-list">
+          <li>
+            <strong>Actualizar main:</strong>
+            <span>Ejecuta <code>git switch main</code> y <code>git pull</code> antes de empezar.</span>
+          </li>
+          <li>
+            <strong>Crear rama corta:</strong>
+            <span>Usa <code>git switch -c feat/mi-cambio</code> con un único objetivo claro.</span>
+          </li>
+          <li>
+            <strong>Subir y abrir PR:</strong>
+            <span>Haz push con <code>git push -u origin feat/mi-cambio</code> y abre el Pull Request hacia <code>main</code>.</span>
+          </li>
+          <li>
+            <strong>Validación automática:</strong>
+            <span>Espera a que los checks de Integración Continua pasen en verde antes de mezclar.</span>
+          </li>
+          <li>
+            <strong>Merge y limpieza:</strong>
+            <span>Fusiona el PR, borra la rama remota en GitHub y limpia tu local con <code>git branch -d</code>.</span>
+          </li>
+        </ol>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Proyecto de documentación técnica · Validado automáticamente con <strong>GitHub Actions</strong> y <code>html-validate</code>.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
